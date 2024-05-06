@@ -1,4 +1,4 @@
-A lightweight library helping with registration and data generation.
+A lightweight library to help with registration and data generation in Minecraft.
 
 # Usage
 This library provides helper functions and wrappers around for various Holders and registries. To be able to use Regilite, you firstly create and register a Regilite-object. This object will do the actual registring data to events and doing DataGen.
